@@ -1,0 +1,6 @@
+This repository contains original firmware source code licensed under the MIT License (see LICENSE).
+
+One file is provided under a Texas Instruments BSD-3-Clause-like license notice:
+- lnk_msp430fr5969.cmd  (see also LICENSES/TI_BSD3.txt)
+
+Build outputs (e.g., Debug/) are excluded from version control.
